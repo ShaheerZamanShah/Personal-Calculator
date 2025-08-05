@@ -1,13 +1,38 @@
-# Professional Calculator - React Application
+# 🧮 Professional Calculator Website
 
-A feature-rich calculator application built with React.js.
+A beautiful, feature-rich calculator application built with React.js featuring proper order of operations (PEMDAS), equation display, and local history tracking.
 
-## Features
+![Calculator Preview](https://via.placeholder.com/800x400/667eea/ffffff?text=Professional+Calculator)
 
-- **Basic Calculations**: Addition, subtraction, multiplication, division
-- **Advanced Functions**: Square root, percentage, power functions
-- **History Tracking**: Save and retrieve calculation history locally
-- **Responsive Design**: Works on desktop and mobile devices
+## ✨ Features
+
+### 🔢 **Core Functionality**
+- **Basic Operations**: Addition (+), Subtraction (−), Multiplication (×), Division (÷)
+- **Advanced Functions**: Square root (√), Percentage (%), Power (x²)
+- **PEMDAS Support**: Proper order of operations (7 + 7 × 7 = 56, not 98)
+- **Decimal Support**: Full floating-point arithmetic
+- **Error Handling**: Graceful error management
+
+### 📱 **User Experience**
+- **Complete Equation Display**: Shows full equations like "8 + 8 = 16"
+- **Smart Backspace**: Edit equations or results intelligently
+- **Real-time Expression Building**: See your equation as you type
+- **Clean White Design**: Professional, modern interface
+- **Responsive Layout**: Works perfectly on all devices
+
+### 📊 **History Features**
+- **Local Storage**: Persistent calculation history
+- **Recent Calculations**: Shows last 5 calculations in sidebar
+- **Detailed History**: Expression and result tracking
+- **Auto-save**: Never lose your calculations
+
+## 🎨 Design Highlights
+
+- **Professional White Theme** with gradient backgrounds
+- **Intuitive Button Layout** with color-coded operations
+- **Smooth Animations** and hover effects
+- **Mobile-first Responsive Design**
+- **Clean Typography** for excellent readability
 - **Professional UI**: Modern, clean interface with smooth animations
 - **Local Storage**: Calculations are saved in browser localStorage
 
@@ -58,6 +83,3 @@ calculator/
 4. Push to the branch
 5. Create a Pull Request
 
-## License
-
-This project is licensed under the MIT License.
